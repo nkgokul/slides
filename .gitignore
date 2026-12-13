@@ -4,3 +4,9 @@ log/*.log
 tmp/**
 node_modules/
 .sass-cache
+
+# Editor backup, autosave and lock files (a committed Emacs lock file is a
+# dangling symlink, which makes the GitHub Pages build fail)
+*~
+\#*\#
+.\#*

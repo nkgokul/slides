@@ -1,43 +1,28 @@
-		<!doctype html>
-		<html lang="en">
+<!doctype html>
+<html lang="en">
 
-			<head>
-				<meta charset="utf-8">
+	<head>
+		<meta charset="utf-8">
 
-				<title>Exploring PHP 7 and its new features</title>
+		<title>Exploring PHP 7 and its new features</title>
 
-				<meta name="description" content="Exploring PHP 7 and its new features">
-				<meta name="author" content="Gokul NK">
+		<meta name="description" content="Exploring PHP 7 and its new features">
+		<meta name="author" content="Gokul NK">
 
-				<meta name="apple-mobile-web-app-capable" content="yes" />
-				<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
 
-				<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+		<!-- reveal.js, vendored in ../vendor/reveal.js (see README.md) -->
+		<link rel="stylesheet" href="../vendor/reveal.js/reset.css">
+		<link rel="stylesheet" href="../vendor/reveal.js/reveal.css">
+		<link rel="stylesheet" href="../vendor/reveal.js/theme/league.css">
+		<link rel="stylesheet" href="../vendor/reveal.js/plugin/highlight/zenburn.css">
 
-				<link rel="stylesheet" href="css/reveal.min.css">
-				<link rel="stylesheet" href="css/theme/default.css" id="theme">
-				<link rel="stylesheet" href="css/custom.css">
+		<!-- Styles shared by all decks, then this deck's own -->
+		<link rel="stylesheet" href="../css/deck.css">
+		<link rel="stylesheet" href="css/custom.css">
+	</head>
 
-				<!-- For syntax highlighting -->
-				<link rel="stylesheet" href="lib/css/zenburn.css">
-
-				<!-- If the query includes 'print-pdf', include the PDF print sheet -->
-				<script>
-					if( window.location.search.match( /print-pdf/gi ) ) {
-						var link = document.createElement( 'link' );
-						link.rel = 'stylesheet';
-						link.type = 'text/css';
-						link.href = 'css/print/pdf.css';
-						document.getElementsByTagName( 'head' )[0].appendChild( link );
-					}
-				</script>
-
-				<!--[if lt IE 9]>
-				<script src="lib/js/html5shiv.js"></script>
-				<![endif]-->
-			</head>
-
-			<body>
+	<body>
 
 				<div class="reveal">
 
@@ -340,38 +325,32 @@
 		    <footer class="dcb-logo logo">
 		      <a href="http://2017.drupalmumbai.org/"><img src="assets/dcm-logo-new.png" height="166" width="159" alt="dcb logo" /></a>
 		    </footer>
-				<script src="lib/js/head.min.js"></script>
-				<script src="js/reveal.min.js"></script>
 
-				<script>
+		<script src="../vendor/reveal.js/reveal.js"></script>
+		<script src="../vendor/reveal.js/plugin/highlight.js"></script>
+		<script src="../vendor/reveal.js/plugin/zoom.js"></script>
+		<script src="../vendor/reveal.js/plugin/notes.js"></script>
 
-					// Full list of configuration options available here:
-					// https://github.com/hakimel/reveal.js#configuration
-					Reveal.initialize({
-						controls: false,
-						progress: true,
-						history: true,
-						center: true,
+		<script>
 
-						theme: Reveal.getQueryHash().theme, // available themes are in /css/theme
-						transition: Reveal.getQueryHash().transition || 'default', // default/cube/page/concave/zoom/linear/fade/none
+			// Full list of configuration options: https://revealjs.com/config/
+			// Any option can also be set from the URL, e.g. ?transition=zoom
+			Reveal.initialize({
+				controls: false,
+				progress: true,
+				history: true,
+				center: true,
 
-						// Parallax scrolling
-						// parallaxBackgroundImage: 'https://s3.amazonaws.com/hakim-static/reveal-js/reveal-parallax-1.jpg',
-						// parallaxBackgroundSize: '2100px 900px',
+				// The footer logos sit in this margin around the slide
+				margin: 0.1,
 
-						// Optional libraries used to extend on reveal.js
-						dependencies: [
-							{ src: 'lib/js/classList.js', condition: function() { return !document.body.classList; } },
-							{ src: 'plugin/markdown/marked.js', condition: function() { return !!document.querySelector( '[data-markdown]' ); } },
-							{ src: 'plugin/markdown/markdown.js', condition: function() { return !!document.querySelector( '[data-markdown]' ); } },
-							{ src: 'plugin/highlight/highlight.js', async: true, callback: function() { hljs.initHighlightingOnLoad(); } },
-							{ src: 'plugin/zoom-js/zoom.js', async: true, condition: function() { return !!document.body.classList; } },
-							{ src: 'plugin/notes/notes.js', async: true, condition: function() { return !!document.body.classList; } }
-						]
-					});
+				// none/fade/slide/convex/concave/zoom
+				transition: 'convex',
 
-				</script>
+				plugins: [ RevealHighlight, RevealZoom, RevealNotes ]
+			});
 
-			</body>
-		</html>
+		</script>
+
+	</body>
+</html>
